@@ -2,6 +2,16 @@
 
 基于 Meta Segment Anything 的人工框选、批量分割实验。保留本地修改的 `segment_anything/automatic_mask_generator.py` 及官方源码；上游基线为 `dca509fe793f601edb92606367a655c15ac00fdf`。
 
+
+## 项目概览
+
+- **用途**：通过人工框选提示提取无人机前景，辅助制作融合数据所需的掩码。
+- **输入**：待分割图片及 SAM 模型权重。
+- **输出**：二值掩码和分割效果叠加图。
+- **操作方式**：运行单图脚本后拖动鼠标框选目标，按 Enter 确认，按 `r` 重画，按 `q` 退出。
+
+生成的掩码可整理为与前景图片同名的文件，供[泊松融合项目](https://github.com/Eolande666/poisson_image_editing)使用。
+
 ## 安装与使用
 
 ```bash
