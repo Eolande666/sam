@@ -1,0 +1,82 @@
+.nfs*
+
+# compilation and distribution
+__pycache__
+_ext
+*.pyc
+*.pyd
+*.so
+*.dll
+*.egg-info/
+build/
+dist/
+wheels/
+
+# pytorch/python/numpy formats
+*.pth
+*.pkl
+*.npy
+*.ts
+model_ts*.txt
+
+# onnx models
+*.onnx
+
+# ipython/jupyter notebooks
+**/.ipynb_checkpoints/
+
+# Editor temporaries
+*.swn
+*.swo
+*.swp
+*~
+
+# editor settings
+.idea
+.vscode
+_darcs
+
+# demo 
+**/node_modules
+yarn.lock
+package-lock.json
+# Local environments and caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+.env
+.env.*
+!.env.example
+# Credentials, datasets, checkpoints and generated output
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.db
+*.sqlite*
+*.xlsx
+*.xls
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.zip
+*.log
+runs/
+training_runs/
+output/
+outputs/
+input/
+datasets/
+models/
+backgrounds/
+foreground/
+tmp/
